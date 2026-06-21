@@ -1,0 +1,13 @@
+{
+  "name": "margaropoulos-site",
+  "version": "1.0.0",
+  "description": "Margaropoulos & Associates – Scientia Legis law firm website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
